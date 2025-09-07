@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#9f66ff"/>
+      <stop offset="1" stop-color="#402966"/>
+    </linearGradient>
+  </defs>
+  <rect width="100%" height="100%" fill="url(#g)"/>
+  <g transform="translate(400,300)">
+    <circle r="140" fill="#fff" opacity="0.15"/>
+    <circle r="100" fill="#fff" opacity="0.1"/>
+  </g>
+  <text x="50%" y="85%" text-anchor="middle" font-family="Vazirmatn, sans-serif" font-size="36" fill="#ffffff" opacity="0.95">براونی فاج</text>
+</svg>
